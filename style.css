@@ -1,0 +1,532 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background-color: #f4f2ee;
+}
+/*Sing up form css */
+.formMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+.formMain img {
+  width: 150px;
+}
+.formBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px #ccc;
+  gap: 10px;
+}
+.formBox p {
+  color: #ccc;
+  font-size: 14px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+input {
+  width: 70%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+input:focus {
+  outline: 1px solid #0866ff;
+}
+form button {
+  width: 70%;
+  padding: 10px;
+  background-color: #00a400;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.terms {
+  text-align: center;
+  margin-top: 10px;
+  width: 70%;
+}
+body {
+  background-color: white;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Poppins", sans-serif;
+}
+body,
+p,
+a,
+button {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+}
+/* navbar */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 50px;
+}
+.hidden {
+  display: none;
+}
+.navIcons {
+  display: flex;
+  gap: 10px;
+}
+
+.navIcons .fa-brands {
+  color: #5e615e;
+  border: 1px solid #5e615e;
+  padding: 10px;
+  border-radius: 50%;
+}
+.navIcons .fa-brands:hover {
+  background-color: #95adbe;
+  color: white;
+  border: none;
+}
+.logo h1 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+}
+.logo span {
+  color: #ff7a5c;
+}
+.logo p {
+  color: #5e615e;
+  letter-spacing: 2.5px;
+}
+.search {
+  display: flex;
+  width: 300px;
+
+  border-radius: 30px;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  padding: 15px 20px;
+  outline: none;
+  background-color: #eee; /* input background */
+  color: #333;
+  font-size: 16px;
+  height: 50px;
+  border-radius: 30px 0 0 30px;
+}
+
+.search button {
+  background-color: #88a2b9; /* icon button background color */
+  border: none;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 0px 30px 30px 0px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+hr {
+  width: 100%;
+  color: #ebebeb;
+}
+
+.search button i {
+  font-size: 18px;
+}
+.secondNav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+.secondNav a {
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  letter-spacing: 2px;
+}
+.secondNav a:hover {
+  color: #88a2b9;
+  text-decoration: underline;
+}
+/* hero sectio */
+.heroSection {
+  background-image: url(assets/bgwomen.png);
+  background-size: cover;
+  background-repeat: no-repeat; /* repeat na ho */
+  background-position: center;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding-left: 50px;
+}
+.heroSection h1 {
+  font-size: 60px;
+}
+.heroSection p {
+  font-size: 18px;
+}
+.heroSection button {
+  padding: 15px 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  width: 150px;
+  border: none;
+  cursor: pointer;
+}
+.bactive {
+  background-color: #88a2b9;
+  color: white;
+}
+.boff {
+  background-color: white;
+  color: black;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  padding: 40px;
+}
+.card img {
+  width: 150px;
+  background-color: #c9c7c5;
+  border-radius: 50%;
+  border: 1px solid #c9c7c5;
+}
+.card p {
+  text-align: center;
+  color: #5e615e;
+}
+.booksCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: -90px;
+}
+.card img:hover {
+  background-color: #88a2b9;
+  border: 2px solid #88a2b9;
+}
+.counterBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f5f4f0;
+  padding: 50px;
+  margin-top: 50px;
+}
+.counter {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+.counter h1 {
+  font-size: 50px;
+}
+.counter p {
+  color: #5e615e;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+.welcome {
+  display: flex;
+  gap: 40px;
+  margin-top: 50px;
+}
+.wImg {
+  width: 50%;
+}
+.wImg img {
+  width: 500px;
+}
+.wText {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 80px;
+}
+.wText h4 {
+  color: #ff7a5c;
+  letter-spacing: 2px;
+}
+.wText h1 {
+  font-size: 50px;
+  color: #5e615e;
+}
+.wText p {
+  color: #5e615e;
+  line-height: 35px;
+}
+.wText button {
+  background-color: #88a2b9;
+  color: white;
+  font-size: 16px;
+  width: 200px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.bText {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+.bText p {
+  color: #ff7a5c;
+  font-size: 20px;
+}
+.bText h1 {
+  font-size: 50px;
+  color: #5e615e;
+}
+.blogBox {
+  margin-top: 50px;
+  display: flex;
+  gap: 20px;
+  padding: 50px 80px;
+}
+.bCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 45px;
+}
+.bCard img {
+  width: 350px;
+}
+.bCircle {
+  background-color: #f5f4f0;
+  border: 1px solid #f5f4f0;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  position: absolute;
+  top: 170px;
+  left: 125px;
+}
+.bCircle:hover {
+  background-color: #88a2b9;
+  border: none;
+}
+.bCircle:hover h1 {
+  color: white;
+}
+.bCircle h1 {
+  color: #88a2b9;
+  font-size: 35px;
+}
+
+.bCircle p {
+  color: #5e615e;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+.bContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+.bContent p {
+  color: #5e615e;
+  padding: 0px 20px;
+  text-align: center;
+}
+.bContent h1:hover {
+  color: #88a2b9;
+}
+.footOne {
+  margin-top: 50px;
+  height: 350px;
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 50px;
+  gap: 20px;
+}
+.footTwo {
+  background-color: #000000;
+  color: #5e615e;
+  padding: 20px 50px;
+}
+.fConnect {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 25%;
+}
+.fConnect p {
+  line-height: 25px;
+}
+.fQ {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 25%;
+}
+
+.footOne .fLink,
+.fLegal,
+.fCompany {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 20%;
+}
+.footOne a {
+  text-decoration: none;
+  color: white;
+}
+.footOne .fAddres {
+  display: flex;
+  gap: 12px;
+}
+.footOne h2:hover,
+.footOne .fa-solid:hover {
+  color: #88a2b9;
+  cursor: pointer;
+}
+.fSocial {
+  display: flex;
+  gap: 10px;
+}
+.fSocial i {
+  border: 1px solid #88a2b9;
+  background-color: #88a2b9;
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+@media all and (max-width: 500px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  .navIcons {
+    gap: 5px;
+  }
+  .secondNav {
+    display: none;
+  }
+  .hidden {
+    display: block;
+
+    font-size: 25px;
+    padding: 10px 20px;
+  }
+  .heroSection {
+    padding-left: 10px;
+    height: 350px;
+  }
+  .heroSection h1 {
+    font-size: 25px;
+  }
+  .heroSection p {
+    font-size: 16px;
+  }
+  .heroSection button {
+    padding: 10px;
+    font-size: 12px;
+    width: 100px;
+  }
+  .booksCard {
+    flex-direction: column;
+  }
+  .counterBox {
+    flex-direction: column;
+    gap: 80px;
+  }
+  .welcome {
+    flex-direction: column;
+  }
+  .wImg img {
+    display: none;
+  }
+  .wText {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+  .wText h4 {
+    color: #ff7a5c;
+    letter-spacing: 1px;
+  }
+  .wText h1 {
+    font-size: 30px;
+  }
+  .wText p {
+    line-height: 30px;
+    text-align: center;
+  }
+  .blogBox {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+  .blog {
+    margin-top: 50px;
+  }
+  .footOne {
+    flex-direction: column;
+    height: fit-content;
+    padding: 40px 10px;
+  }
+  .footTwo {
+    padding: 10px;
+  }
+  .footOne .fLink,
+  .fLegal,
+  .fCompany,
+  .fQ,
+  .fConnect {
+    width: 100%;
+    padding-left: 20px;
+    margin-top: 30px;
+  }
+}
